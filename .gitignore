@@ -1,0 +1,14 @@
+# Credentials — never commit
+.env
+
+# Homebridge runtime data
+homebridge/config.json
+homebridge/persist/
+homebridge/accessories/
+homebridge/cache/
+homebridge/logs/
+homebridge/backups/
+homebridge/node_modules/
+
+# macOS
+.DS_Store

@@ -1,0 +1,21 @@
+{
+  "bridge": {
+    "name": "Homebridge",
+    "username": "CC:22:3D:E3:CE:30",
+    "port": 51826,
+    "pin": "031-45-154"
+  },
+  "accessories": [],
+  "platforms": [
+    {
+      "platform": "WyzeSmartHome",
+      "name": "Wyze",
+      "username": "${WYZE_EMAIL}",
+      "password": "${WYZE_PASSWORD}",
+      "keyId": "${WYZE_KEY_ID}",
+      "apiKey": "${WYZE_API_KEY}",
+      "refreshInterval": 60000,
+      "lowBatteryPercentage": 20
+    }
+  ]
+}
